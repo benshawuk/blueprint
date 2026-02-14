@@ -1,0 +1,9 @@
+/* Custom application styles
+ * Tailwind CSS handles most styling via CDN.
+ * Add project-specific overrides and custom styles below.
+ */
+html {
+  scrollbar-gutter: stable;
+  overflow-y: scroll;
+  overflow-x: hidden;
+}

@@ -1,0 +1,22 @@
+{
+  "name": "benshaw/blueprint",
+  "description": "BluePrint - A lightweight PHP MVC micro-framework",
+  "type": "project",
+  "require": {
+    "phpmailer/phpmailer": "^6.9",
+    "filp/whoops": "^2.18"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/",
+      "Tests\\": "tests/"
+    }
+  },
+  "require-dev": {
+    "kint-php/kint": "^6.0",
+    "phpunit/phpunit": "^10.0"
+  },
+  "scripts": {
+    "test": "phpunit --no-coverage --testdox"
+  }
+}
